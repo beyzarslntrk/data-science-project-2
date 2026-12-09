@@ -2,10 +2,10 @@ import psycopg2
 
 conn = psycopg2.connect(
     host="localhost",
-    port=5432,
+    port=5434,
     database="postgres",
     user="postgres",
-    password="postgres"
+    password="220823"
 )
 cur = conn.cursor()
 
