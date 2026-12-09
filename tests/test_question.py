@@ -32,6 +32,7 @@ from data.question import (
 USER_ID = 787  # ← BURAYI DEĞİŞTİR
 
 
+
 def run_common_test(expected_data, tested_func):
     result = tested_func()
     assert result == expected_data
